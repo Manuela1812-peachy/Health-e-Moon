@@ -1,0 +1,76 @@
+// Textos originais do app, prontos para ouvir sem internet e sem IA.
+// (As histórias "A chuva na janela", "A cabana na neve" e "O farol tranquilo" ficam em views/parts.js.)
+export const LEARN = [
+  { id: 'apr-psicologia', topic: 'Psicologia', title: 'O que o sono faz com as lembranças', paragraphs: [
+    'Hoje a conversa é sobre uma coisa que o seu cérebro já sabe fazer sozinho: cuidar das lembranças enquanto você dorme.',
+    'Durante o dia, tudo o que você vive deixa marcas. Uma frase ouvida, o caminho até a padaria, uma ideia no meio do banho. No começo, essas marcas são frágeis, como pegadas na areia molhada.',
+    'Quando o sono chega, o cérebro não desliga. Ele muda de tarefa. Parte do que foi vivido volta a ser percorrido em silêncio, e as marcas mais importantes ficam mais firmes. Os cientistas chamam isso de consolidação da memória.',
+    'É por isso que estudar e depois dormir costuma funcionar melhor do que atravessar a noite estudando. O descanso faz parte de aprender.',
+    'O sono também passa por fases diferentes, que se repetem ao longo da noite. Em algumas, o corpo descansa profundamente. Em outras, os sonhos ficam mais vivos.',
+    'Então, se uma ideia boa aparecer agora, você não precisa segurá-la com força. Anote, se quiser. Depois, deixe que a noite faça a parte dela.',
+    'Resumindo, bem devagar: o dia escreve, e o sono passa a limpo. Você não precisa supervisionar.',
+  ] },
+  { id: 'apr-historia', topic: 'História', title: 'Quando as palavras viraram marcas', paragraphs: [
+    'Imagine um tempo em que nenhuma palavra podia ser guardada. Uma história existia enquanto alguém a contava, e depois ficava só na lembrança.',
+    'Há mais de cinco mil anos, na Mesopotâmia, onde hoje fica o Iraque, pessoas começaram a marcar pequenas placas de argila úmida. Usavam um instrumento de ponta, e cada toque deixava um sinal em forma de cunha. Por isso essa escrita se chama cuneiforme.',
+    'As primeiras marcas não eram poemas. Eram contas: medidas de grãos, animais, entregas. A escrita nasceu, em boa parte, para ajudar a lembrar de coisas simples.',
+    'No Egito, outra escrita floresceu, cheia de pássaros, olhos e folhas. Foram os hieróglifos, desenhados em paredes e em folhas de papiro.',
+    'Mais tarde, os fenícios usaram um conjunto pequeno de sinais, um para cada consoante. Os gregos adaptaram esses sinais e acrescentaram as vogais. Do alfabeto grego veio, aos poucos, a família de letras que usamos hoje.',
+    'E na China surgiu o papel, leve e macio, que viajou lentamente pelo mundo até chegar às mesas de quem escreve.',
+    'Cada letra que você conhece fez um caminho longuíssimo, passando de mão em mão, para chegar até aqui. E agora ela pode descansar, junto com você.',
+  ] },
+  { id: 'apr-idiomas', topic: 'Idiomas', title: 'Palavras que vieram de longe', paragraphs: [
+    'As palavras também viajam. Algumas das mais comuns da nossa casa chegaram de lugares distantes e gostaram tanto que ficaram.',
+    'Pense na almofada, macia, encostada em você. O nome dela veio do árabe. Muitas palavras do português que começam com "al" têm essa origem, porque durante séculos o árabe foi falado na Península Ibérica.',
+    'O açúcar e o azeite fizeram o mesmo caminho. Estão na cozinha há tanto tempo que ninguém mais percebe o sotaque.',
+    'O chá veio da China. Em algumas línguas, o nome soa parecido com "chá". Em outras, parecido com "tê". A diferença vem dos portos e das rotas por onde a folha viajou.',
+    'Do tupi, falado por povos que já viviam aqui, vieram a pipoca, o abacaxi e muitos nomes de rios, bichos e lugares.',
+    'E das línguas africanas trazidas ao Brasil vieram palavras cheias de afeto. Cafuné, aquele carinho lento nos cabelos, é uma delas.',
+    'Repare que bonito: numa única frase nossa cabem muitos povos conversando baixinho. Almofada. Chá. Cafuné. Três palavras de três mundos, boas para terminar o dia.',
+  ] },
+  { id: 'apr-literatura', topic: 'Literatura', title: 'A mulher que contava histórias à noite', paragraphs: [
+    'Existe um livro inteiro feito de noites. Ele se chama As Mil e Uma Noites, e quem conta as histórias é Sherazade.',
+    'Toda noite ela começa um conto. E toda noite, quando a madrugada chega, ela para antes do fim. O rei, curioso, espera pela noite seguinte. E assim uma história vai puxando a outra, como contas num fio.',
+    'O livro não tem um único autor. Ele foi crescendo ao longo de séculos, com contos vindos da Pérsia, da Índia e do mundo árabe, copiados e recontados por muitas pessoas.',
+    'No começo do século dezoito, o francês Antoine Galland traduziu as Noites, e elas encantaram a Europa.',
+    'Uma curiosidade: a história de Aladim não estava nos manuscritos árabes antigos do livro. Galland a ouviu de um contador de histórias sírio, chamado Hanna Diyab, e a colocou na coleção.',
+    'Sherazade nos deixou uma lição tranquila: não é preciso terminar tudo hoje. Uma história pode parar no meio, em segurança, e continuar amanhã.',
+    'A sua também pode.',
+  ] },
+  { id: 'apr-curiosidades', topic: 'Curiosidades', title: 'Pequenas coisas sobre a Lua', paragraphs: [
+    'A Lua que está lá fora agora é a mesma que iluminou todas as noites de que alguém já se lembrou.',
+    'Ela mostra sempre o mesmo rosto para a Terra. Isso acontece porque leva o mesmo tempo para girar em torno de si e para dar uma volta ao nosso redor. É como se dançasse conosco sem nunca virar as costas.',
+    'Ela parece perto, mas está, em média, a cerca de trezentos e oitenta e quatro mil quilômetros daqui.',
+    'A luz da Lua não é dela. É a luz do Sol, que toca o chão cinzento e volta para nós mais suave, quase sussurrada.',
+    'É ela também, com a ajuda do Sol, que puxa os oceanos de leve e faz as marés subirem e descerem, dia após dia.',
+    'Na Lua não há vento nem chuva como os nossos. Por isso as pegadas dos astronautas continuam lá, quietinhas, no pó.',
+    'E, bem devagar, ela se afasta de nós: poucos centímetros por ano. Tão devagar que não há motivo nenhum para pressa. Amanhã ela volta. Pode fechar os olhos.',
+  ] },
+];
+export const COMFORT = [
+  { id: 'com-parar', title: 'Você pode parar por hoje', paragraphs: [
+    'Oi. Que bom que você veio se deitar um pouco.',
+    'Eu não vou pedir nada. Não tem lista, não tem resposta certa. Tem só esta voz baixa e o seu cobertor.',
+    'Talvez o dia tenha sido grande demais. Talvez tenha ficado alguma coisa pela metade. Pode ficar. As coisas pela metade sabem esperar.',
+    'Você fez o que deu para fazer com a energia que tinha. Isso já conta.',
+    'Se algum pensamento insistir, não precisa brigar com ele. Deixe que ele se sente num canto do quarto. Ele não precisa ser resolvido para você descansar.',
+    'Sinta o travesseiro segurando a sua cabeça. Ele está fazendo todo o trabalho agora.',
+    'Eu continuo por aqui mais um pouquinho. [pausa 8] Sem pressa. [pausa 8] Boa noite.',
+  ] },
+  { id: 'com-noite', title: 'Enquanto a noite passa', paragraphs: [
+    'A noite não está pedindo que você durma. Ela só está passando, do jeito dela, por cima dos telhados.',
+    'Em alguma janela, uma luz pequena se apagou agora. Em outra, alguém também está acordado, ouvindo o silêncio.',
+    'Se o sono demorar, tudo bem. Ficar deitada, no escuro, com o corpo solto, também é descanso.',
+    'Não olhe as horas, se puder. Os números não ajudam. A cama continua morna sem eles.',
+    'Solte um pouco a testa. [pausa 5] Solte a mandíbula. [pausa 5] Deixe as mãos abertas.',
+    'Não falta nada para fazer aqui. A noite sabe o caminho até a manhã, e leva você junto.',
+  ] },
+  { id: 'com-cha', title: 'Uma conversa baixinha', paragraphs: [
+    'Vamos fazer de conta que estamos numa cozinha pequena, bem tarde. A chaleira acabou de se calar.',
+    'Há duas xícaras na mesa. A sua tem a borda um pouquinho gasta, daquele jeito que só as xícaras preferidas têm.',
+    'Se você quisesse me contar do seu dia, eu ouviria. Se não quiser, a gente só fica olhando a fumaça subir.',
+    'Sabe o que eu acho bonito? Que você continue sendo você mesma nos dias em que não produz nada. O seu valor não fica guardado na lista de tarefas.',
+    'O chá vai esfriando devagar. Lá fora passa um carro, e o som vai ficando pequeno, pequeno, até sumir.',
+    'Agora a gente lava as xícaras amanhã. Apaga a luz da cozinha. E volta para o quarto, sem fazer barulho.',
+  ] },
+];
