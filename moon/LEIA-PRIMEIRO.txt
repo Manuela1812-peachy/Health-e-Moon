@@ -1,0 +1,21 @@
+MY LITTLE MOON — NO SITE NOVO, JUNTINHO COM O HEALTH 🌙
+=========================================================
+
+Aqui o Moon mora fora do Claude, no mesmo site do Health.
+A ligação do sono já vem pronta: cada noite e cochilo que
+você registrar aqui vai sozinho para a página Sono do
+Health, sem arquivo e sem digitar nos dois. Você não
+configura nada.
+
+Seus dados (sono, diário, livros, histórias) moram neste
+aparelho. Para trazer os dados do Claude, uma única vez:
+no Claude, Ajustes > Backup > "Exportar tudo (.json)";
+aqui, Ajustes > Backup > "Importar backup". As gravações
+de voz e as capas não vão no backup (já era assim).
+
+Histórias e conversa com IA não funcionam fora do Claude
+sem servidor próprio. Sons, diário, sono, biblioteca e as
+vozes do aparelho continuam do jeitinho de sempre.
+
+Os passinhos completos estão no LEIA-PRIMEIRO do pacote.
+Com carinho, Daisy 🐲💗
