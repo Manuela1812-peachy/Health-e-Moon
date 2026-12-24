@@ -1,0 +1,36 @@
+HEALTH E MY LITTLE MOON NO GITHUB PAGES 🌸🌙
+===========================================
+
+Health: /health/
+My Little Moon: /moon/
+Sem marca d'água do Netlify.
+
+SONO
+----
+Os dois moram no mesmo endereço. Quando uma noite ou cochilo é
+registrado, corrigido ou apagado no Moon, ele guarda sozinho na
+caixinha compartilhada deste aparelho e a página Sono do Health
+lê dali. Sem arquivo toda vez e sem digitar nos dois.
+Limite honesto: sem servidor, essa ligação é neste aparelho e
+neste navegador/aplicativo instalado. Não atravessa para outro
+aparelho sozinha.
+
+NOTIFICAÇÕES
+------------
+Começaram hoje, 24/12/2026, de manhã. No GitHub Pages não há
+servidor para mandar push com o aplicativo totalmente fechado.
+Com o Health instalado na tela de início, permissão ligada e o
+aplicativo aberto ou ainda ativo em segundo plano, a Daisy chama
+pelas notificações do aparelho e insiste conforme as
+Configurações. Se o iPhone encerrar o aplicativo, ele não acorda
+sozinho no horário: ao abrir de novo, a Daisy mostra o atraso e
+volta a insistir. Não prometer notificação fechada garantida.
+
+DADOS E PRIVACIDADE
+-------------------
+Dados de uso ficam no aparelho. Não colocar cópia de segurança,
+exames, receitas nem arquivo de dados dentro do repositório.
+Repositório público do GitHub Pages pode ser visto por qualquer
+pessoa; o código contém textos de recomendações e nomes de
+remédios já existentes no aplicativo. Conferir isso antes de
+publicar publicamente.
